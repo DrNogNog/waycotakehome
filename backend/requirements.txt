@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+langchain-openai
+langchain-pinecone >= 0.2.0
+langchain
+langchain-core
+langchain-text-splitters
+pinecone-client
+sqlalchemy
+psycopg2-binary
+PyPDF2
+python-jose[cryptography]
+numpy
